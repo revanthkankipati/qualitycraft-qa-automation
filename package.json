@@ -1,0 +1,47 @@
+{
+  "name": "qualitycraft-qa-automation",
+  "version": "1.0.0",
+  "description": "QA & Test Automation Portfolio - QualityCraft Demo Legaltech Platform",
+  "main": "app/server.js",
+  "scripts": {
+    "start": "node app/server.js",
+    "dev": "nodemon app/server.js",
+    "test:ui": "npx playwright test tests/ui",
+    "test:ui:headed": "npx playwright test tests/ui --headed",
+    "test:api": "npx playwright test tests/api",
+    "test:all": "npx playwright test",
+    "install:playwright": "npx playwright install chromium",
+    "db:init": "node app/db/init.js",
+    "lint": "npx eslint app --ext .js"
+  },
+  "keywords": [
+    "qa",
+    "test-automation",
+    "playwright",
+    "api-testing",
+    "portfolio",
+    "legaltech"
+  ],
+  "author": "Vasavi Vanam",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "express-session": "^1.17.3",
+    "helmet": "^7.1.0",
+    "sqlite3": "^6.0.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.41.0",
+    "@types/node": "^20.10.0",
+    "eslint": "^8.55.0",
+    "nodemon": "^3.0.2",
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
